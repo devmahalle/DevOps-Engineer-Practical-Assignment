@@ -1,0 +1,71 @@
+{
+  "scan_timestamp": "2026-05-21T09:21:53Z",
+  "account_id": "000000000000",
+  "region": "us-east-1",
+  "summary": {
+    "total_orphans": 4,
+    "estimated_monthly_waste_usd": 4.4
+  },
+  "findings": [
+    {
+      "resource_id": "vol-535c0a67",
+      "resource_type": "ebs_volume",
+      "reason": "unattached",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 0.8,
+      "tags": {
+        "Environment": "dev",
+        "Name": "nimbuskart-hygiene-orphan-vol",
+        "Project": "nimbuskart-hygiene",
+        "ManagedBy": "terraform",
+        "Owner": "finops"
+      },
+      "suggested_action": "delete",
+      "safe_to_auto_delete": true
+    },
+    {
+      "resource_id": "eipalloc-4de4395f",
+      "resource_type": "elastic_ip",
+      "reason": "unattached",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 3.6,
+      "tags": {
+        "ManagedBy": "terraform",
+        "Name": "nimbuskart-hygiene-orphan-eip",
+        "Project": "nimbuskart-hygiene",
+        "Environment": "dev",
+        "Owner": "finops"
+      },
+      "suggested_action": "release",
+      "safe_to_auto_delete": true
+    },
+    {
+      "resource_id": "vol-9834070c",
+      "resource_type": "ebs_volume",
+      "reason": "missing_tags: Project,Environment,Owner",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 0.0,
+      "tags": {
+        "Project": null,
+        "Environment": null,
+        "Owner": null
+      },
+      "suggested_action": "review",
+      "safe_to_auto_delete": false
+    },
+    {
+      "resource_id": "vol-b6e4caba",
+      "resource_type": "ebs_volume",
+      "reason": "missing_tags: Project,Environment,Owner",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 0.0,
+      "tags": {
+        "Project": null,
+        "Environment": null,
+        "Owner": null
+      },
+      "suggested_action": "review",
+      "safe_to_auto_delete": false
+    }
+  ]
+}

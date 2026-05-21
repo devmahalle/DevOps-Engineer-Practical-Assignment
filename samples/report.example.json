@@ -1,0 +1,39 @@
+{
+  "scan_timestamp": "2026-05-20T17:13:36Z",
+  "account_id": "000000000000",
+  "region": "us-east-1",
+  "summary": {
+    "total_orphans": 2,
+    "estimated_monthly_waste_usd": 0.0
+  },
+  "findings": [
+    {
+      "resource_id": "vol-f9b05822",
+      "resource_type": "ebs_volume",
+      "reason": "missing_tags: Project,Environment,Owner",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 0.0,
+      "tags": {
+        "Project": null,
+        "Environment": null,
+        "Owner": null
+      },
+      "suggested_action": "review",
+      "safe_to_auto_delete": false
+    },
+    {
+      "resource_id": "vol-c1f78c0b",
+      "resource_type": "ebs_volume",
+      "reason": "missing_tags: Project,Environment,Owner",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 0.0,
+      "tags": {
+        "Project": null,
+        "Environment": null,
+        "Owner": null
+      },
+      "suggested_action": "review",
+      "safe_to_auto_delete": false
+    }
+  ]
+}
